@@ -12,9 +12,9 @@ import javax.swing.JTextField;
  * @author u09240620109
  */
 public class Util {
-    public static void habilitar(JComponent ... componentes) {
+    public static void habilitar(boolean valor, JComponent ... componentes) {
         for (int i = 0; i < componentes.length; i++) {
-            componentes[i].setEnabled(false);
+            componentes[i].setEnabled(valor);
             
         }
     
